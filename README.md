@@ -1,3 +1,5 @@
+
+
 # ros2_service_load_balancing
 
 This package helps ROS2 services implement load balancing functionality.
@@ -75,7 +77,7 @@ $ source /opt/ros/rolling/setup.bash
 $ ros2 run demo_nodes_cpp add_two_ints_server --ros-args -r add_two_ints:=load_balancing/add_two_ints/s2
 ```
 
-Note that you must use different name under load_balancing/add_two_ints/.
+Note that you must use different name under /load_balancing/add_two_ints/.
 
 ## launch service client
 
